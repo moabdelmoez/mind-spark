@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e7f5ff">
+  <title>MindSpark Academy | Coding &amp; robotics for ages 5–18</title>
+  <meta name="description" content="Explore coding and robotics workshops for children ages 5–18. Learn ScratchJr, Scratch, Python and App Inventor, and build Arduino projects with MindSpark Academy.">
+  <link rel="icon" href="assets/spark.png">
+
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="assets/gsap.min.js"></script>
+  <script defer src="assets/ScrollTrigger.min.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <filter id="on-white" color-interpolation-filters="sRGB">
+        <feColorMatrix values="-.25 0 -.978 0 1.31  -.61 0 -.382 0 1.16  -.959 0 .25 0 1.005  0 0 0 1 0"/>
+      </filter>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+      <symbol id="phone" viewBox="0 0 24 24"><path d="M7.5 3H4.7A1.7 1.7 0 0 0 3 4.9c1 8.6 7.4 15.1 16 16.1a1.7 1.7 0 0 0 2-1.7v-2.8a1.8 1.8 0 0 0-1.4-1.8l-3.6-.9-2.4 2.1a15 15 0 0 1-5.5-5.5L10.2 8l-.9-3.6A1.8 1.8 0 0 0 7.5 3Z"/></symbol>
+      <symbol id="flash" viewBox="0 0 24 24"><path d="M14 1 3.5 14h7L9 23 21 9.4h-8Z"/></symbol>
+      <symbol id="rays" viewBox="0 0 58 56"><path d="M7 25 13 5M21 34 44 13M29 48 52 43" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></symbol>
+    </defs>
+  </svg>
+  <a class="skip" href="#programs">Skip to programs</a>
+  <header id="home">
+    <div class="wrap bar">
+      <a class="brand" href="#home"><img src="assets/brand.png" width="784" height="232" alt="MindSpark Academy"></a>
+      <button class="toggle" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span><span></span></button>
+      <nav aria-label="Main" id="navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#programs">Programs</a>
+        <a href="#robotics">Robotics</a>
+        <a href="#about">About us</a>
+      </nav>
+      <a class="btn dark" href="#contact"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg>Get in touch</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap intro">
+        <div class="copy">
+          <span class="pill"><svg aria-hidden="true"><use href="#flash"/></svg> For ages 5–18</span>
+          <h1 id="title">Where kids turn<br>ideas into <span>code.<svg aria-hidden="true" viewBox="0 0 220 24" preserveAspectRatio="none"><path fill="currentColor" d="M3 16Q96-10 209 8Q230 15 209 15Q112 5 8 23Q-3 24 3 16Z"/></svg></span></h1>
+          <p>Hands-on coding and robotics programs where kids build games, create apps, and bring robots to life.</p>
+          <div class="action">
+            <a class="btn primary" href="#programs">Explore programs<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <svg class="loop" aria-hidden="true" viewBox="0 0 125 68">
+              <path d="M119 4C113 45 61 56 58 30C55 3 97 18 76 44Q58 66 8 45M22 37 6 45 16 61"/>
+            </svg>
+          </div>
+        </div>
+        <div class="art" aria-hidden="true">
+          <svg class="sky" viewBox="0 0 620 550" preserveAspectRatio="none">
+            <path fill="#acdfff" d="M34 347C-10 212 137 115 237 124C337 134 355 10 510 85C654 154 633 388 535 466C416 559 94 562 34 347Z"/>
+          </svg>
+          <img class="kids" src="assets/students-1310.webp" srcset="assets/students-680.webp 680w, assets/students-1310.webp 1310w" sizes="(max-width: 760px) 90vw, (max-width: 1400px) 43vw, 603px" width="1310" height="1200" fetchpriority="high" alt="">
+          <svg class="doodle sparks" viewBox="0 0 58 56"><use href="#rays"/></svg>
+          <svg class="doodle plane" viewBox="0 0 172 145" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 138q45 5 70-29c20-28-6-43-15-26s17 45 52-15" stroke="#2272bf" stroke-width="2.5" stroke-dasharray="6 7"/>
+            <g stroke="#18559c" stroke-width="3.7">
+              <path d="M75 31 164 7l-22 77-26-24-16 13 1-30Z" fill="white"/>
+              <path d="M101 43 164 7l-48 53-16 13Z" fill="#70c5ff"/>
+              <path d="m100 73 12-18 4 5" fill="#195caa"/>
+            </g>
+          </svg>
+          <svg class="doodle code" viewBox="0 0 116 96" fill="#226bd6">
+            <path d="M22 5h72q16 0 16 16v43q0 16-16 16H55L34 91l-1-11H22Q6 80 6 64V21Q6 5 22 5Z" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+            <path d="M36 31 23 43l13 11m43-23 13 12-13 11M68 23 47 61" stroke="white" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+          <svg class="doodle bolt" viewBox="0 0 90 110"><path d="M43 7 9 63h27l-9 39 54-64-29 2L70 7Z" stroke="white" fill="#ff9625" stroke-linejoin="round" stroke-width="7"/></svg>
+          <svg class="doodle star" viewBox="0 0 50 50"><path d="M25 2Q26 22 47 25Q27 27 25 48Q23 28 3 25Q23 22 25 2Z" fill="#ffc032" stroke="#f9a21b" stroke-width="3" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+      <svg class="wave" viewBox="0 0 1440 74" preserveAspectRatio="none" aria-hidden="true"><path d="M0 25C233 88 423-25 715 24S1120 85 1440 18V74H0Z"/></svg>
+    </section>
+
+    <section id="programs" class="wrap space" aria-labelledby="program-heading">
+      <div class="section-head">
+        <h2 id="program-heading">Our programs<svg aria-hidden="true" viewBox="0 0 58 56"><use href="#rays"/></svg></h2>
+        <label class="filter">Filter by age
+          <span><select id="age" aria-controls="courses"><option value="">All ages</option></select><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+        </label>
+      </div>
+      <div role="status" class="sr-only" id="results"></div>
+      <div id="courses">
+        <article data-start="5" data-end="8">
+          <div class="toy"></div><span>Ages 5–8</span>
+          <h3>ScratchJr</h3>
+          <p>Snap blocks together to make characters move, talk, and tell a story.</p>
+          <a class="ask" href="#contact">Ask about ScratchJr<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
+        <article data-start="8" data-end="16">
+          <div class="toy"></div><span>Ages 8–16</span>
+          <h3>Scratch</h3>
+          <p>Design a game with your own characters, controls, and scoring rules.</p>
+          <a class="ask" href="#contact">Ask about Scratch<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
+        <article data-start="12" data-end="18">
+          <div class="toy"></div><span>Ages 12–18</span>
+          <h3>Python</h3>
+          <p>Write your first lines of code and turn them into a quiz or guessing game.</p>
+          <a class="ask" href="#contact">Ask about Python<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
+        <article data-start="14" data-end="18">
+          <div class="toy"></div><span>Ages 14–18</span>
+          <h3>App Inventor</h3>
+          <p>Design screens, connect buttons to actions, and test an app on a phone.</p>
+          <a class="ask" href="#contact">Ask about App Inventor<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
+      </div>
+    </section>
+    <section id="robotics" aria-labelledby="robot-heading">
+      <div class="wrap split">
+        <div class="track">
+          <svg viewBox="0 0 520 410" role="img" aria-label="A two-wheeled robot car following a curved line to a finish flag">
+            <defs>
+              <linearGradient id="board" x2="1" y2="1"><stop stop-color="#ffc852"/><stop offset="1" stop-color="#ff8a18"/></linearGradient>
+              <g id="tire">
+                <rect x="-18" y="-9" width="36" height="18" rx="5" fill="#0a1525" stroke="#57728e" stroke-width="2"/>
+                <path d="M-10-8V8M0-8V8M10-8V8" stroke="#2c4661" stroke-width="4"/>
+              </g>
+              <path id="line" d="M74 315C67 203 171 168 237 261S464 304 422 175C390 71 261 121 138 99"/>
+            </defs>
+            <use href="#line" fill="none" stroke="#51769b" stroke-width="28" stroke-linecap="round"/>
+            <use href="#line" fill="none" stroke="#fff" stroke-dasharray="9 12" stroke-width="3"/>
+            <circle cx="74" cy="315" r="9" fill="#ff9a26"/>
+            <path d="M110 104V26" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+            <path d="M110 27q14-6 30 0t30 0v37q-14 6-30 0t-30 0Z" fill="#ffa02a"/>
+            <g class="car" transform="translate(422 175) rotate(-108)">
+              <use href="#tire" y="-36"/><use href="#tire" y="36"/>
+              <rect x="-42" y="-29" width="82" height="58" rx="14" fill="url(#board)" stroke="#ffe1a3" stroke-width="3"/>
+              <rect x="-29" y="-22" width="43" height="44" rx="6" fill="#168aac" stroke="white" stroke-width="2"/>
+              <path d="M-23-16H8M-23 16H8" stroke="#ffde84" stroke-width="5" stroke-dasharray="3 2"/>
+              <rect x="-20" y="-9" width="24" height="18" rx="4" fill="#132a4a"/>
+              <path d="M-16 4Q-48 10-32-13T5-7" stroke="#fa5336" stroke-width="3" fill="none"/>
+              <path d="M34-14H47M34 14H47" stroke="#bce3fa" stroke-width="13"/>
+              <path d="M46-23v18M46 5v18" stroke="#0c203c" stroke-width="6"/>
+              <circle cx="22" cy="-7" r="3.5" fill="#48e892"/><circle cx="22" cy="7" r="3.5" fill="#fff"/>
+            </g>
+          </svg>
+        </div>
+        <div class="project-intro">
+          <span class="eyebrow">Arduino robotics</span>
+          <h2 id="robot-heading">Code that moves</h2>
+          <p>What makes a robot turn a corner? Kids wire up sensors and motors, then test their code in the real world.</p>
+        </div>
+        <div class="projects">
+          <details open>
+            <summary>Line-following car</summary>
+            <p>Build a toy car that can sense a line. Adjust how fast each wheel turns to keep it on track.</p>
+          </details>
+          <details>
+            <summary>Distance alarm</summary>
+            <p>Connect an ultrasonic sensor to a buzzer. Choose how close an object has to get before the buzzer sounds.</p>
+          </details>
+          <details>
+            <summary>Servo motor challenge</summary>
+            <p>Program a servo motor to swing a little gate open. Can you make it close again after the car passes?</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="wrap split space" aria-labelledby="about-heading">
+      <div>
+        <span class="eyebrow">About MindSpark</span>
+        <h2 id="about-heading">Learning by making</h2>
+      </div>
+      <p>At MindSpark Academy, kids start with an idea of their own. They break it into steps, test what works, and try again when something surprises them. Along the way, they learn to think logically and solve problems creatively.</p>
+    </section>
+    <section id="contact" class="wrap" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Join a workshop<svg viewBox="0 0 58 56" aria-hidden="true"><use href="#rays"/></svg></h2>
+      <p>Looking for a class for your child or a workshop for your school? Contact Mohamed Osama for upcoming dates and availability.</p>
+      <div class="links">
+        <a class="btn primary" href="tel:+201011428113"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg>010 1142 8113</a>
+        <a class="btn dark" href="https://www.facebook.com/share/19VjtuXAT3/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Find us on Facebook<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="#home"><img src="assets/brand.png" width="784" height="232" alt="MindSpark Academy"></a>
+    <a href="#home">Back to top <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+</body>
+</html>
